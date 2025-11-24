@@ -1,5 +1,5 @@
 import { useEffect, useState, type ChangeEvent, type FormEvent } from "react"
-import { createPost, getAllPost } from "../services/post"
+import { getAllPost } from "../services/post"
 
 export default function Post() {
   const [post, setPost] = useState([])
